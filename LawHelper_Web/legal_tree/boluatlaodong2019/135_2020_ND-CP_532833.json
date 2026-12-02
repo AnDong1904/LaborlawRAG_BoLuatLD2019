@@ -1,0 +1,1362 @@
+{
+  "metadata": {
+    "so_luat": "135/2020/NĐ-CP",
+    "date": "01/01/2021",
+    "document_type": "nghi_dinh",
+    "related_articles": "Điều 169 bộ luật lao động 2019",
+    "summary": "Nghị định 135/2020/NĐ-CP quy định chi tiết Điều 169 của Bộ luật Lao động về tuổi nghỉ hưu của người lao động. Văn bản hướng dẫn về thời điểm nghỉ hưu, lộ trình tăng tuổi nghỉ hưu trong điều kiện lao động bình thường, và các trường hợp nghỉ hưu ở tuổi thấp hơn hoặc cao hơn.",
+    "keywords": [
+      "tuổi nghỉ hưu",
+      "chế độ hưu trí",
+      "thời điểm nghỉ hưu",
+      "lộ trình tuổi nghỉ hưu",
+      "điều kiện lao động bình thường",
+      "nghỉ hưu ở tuổi thấp hơn",
+      "nghỉ hưu ở tuổi cao hơn",
+      "thời điểm hưởng chế độ hưu trí",
+      "Điều 169 Bộ luật Lao động",
+      "Nghị định 135/2020/NĐ-CP",
+      "lao động hầm lò",
+      "quy định chuyển tiếp hưu trí"
+    ],
+    "source_file": "135_2020_ND-CP_445512.docx"
+  },
+  "nodes": [
+    {
+      "node_id": 1,
+      "type": "dieu",
+      "number": "1",
+      "title": "Phạm vi điều chỉnh",
+      "summary": "Phạm vi điều chỉnh\\nNghị định này quy định chi tiết Điều 169 của Bộ luật Lao động về tuổi nghỉ hưu.",
+      "content": "Phạm vi điều chỉnh\\nNghị định này quy định chi tiết Điều 169 của Bộ luật Lao động về tuổi nghỉ hưu.",
+      "parent": null,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "1",
+          "title": "Phạm vi điều chỉnh"
+        }
+      ]
+    },
+    {
+      "node_id": 2,
+      "type": "dieu",
+      "number": "2",
+      "title": "Đối tượng áp dụng",
+      "summary": "Đối tượng áp dụng",
+      "content": "Đối tượng áp dụng",
+      "parent": null,
+      "children": [
+        3,
+        4
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        }
+      ]
+    },
+    {
+      "node_id": 3,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Người lao động và người sử dụng lao động quy định tại các khoản 1, 2 và 3 Điều 2 của Bộ luật Lao động.",
+      "content": "Người lao động và người sử dụng lao động quy định tại các khoản 1, 2 và 3 Điều 2 của Bộ luật Lao động.",
+      "parent": 2,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 4,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Cơ quan, tổ chức và cá nhân có liên quan đến bảo hiểm xã hội.",
+      "content": "Cơ quan, tổ chức và cá nhân có liên quan đến bảo hiểm xã hội.",
+      "parent": 2,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 5,
+      "type": "dieu",
+      "number": "3",
+      "title": "Thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí",
+      "summary": "Thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí",
+      "content": "Thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí",
+      "parent": null,
+      "children": [
+        6,
+        7,
+        8
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí"
+        }
+      ]
+    },
+    {
+      "node_id": 6,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Thời điểm nghỉ hưu là kết thúc ngày cuối cùng của tháng đủ tuổi nghỉ hưu theo quy định.\\nĐối với trường hợp người lao động tiếp tục làm việc sau khi đã đủ tuổi nghỉ hưu theo quy định thì thời điểm nghỉ hưu là thời điểm chấm dứt hợp đồng lao động.",
+      "content": "Thời điểm nghỉ hưu là kết thúc ngày cuối cùng của tháng đủ tuổi nghỉ hưu theo quy định.\\nĐối với trường hợp người lao động tiếp tục làm việc sau khi đã đủ tuổi nghỉ hưu theo quy định thì thời điểm nghỉ hưu là thời điểm chấm dứt hợp đồng lao động.",
+      "parent": 5,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 7,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Thời điểm hưởng chế độ hưu trí là bắt đầu ngày đầu tiên của tháng liền kề sau thời điểm nghỉ hưu.",
+      "content": "Thời điểm hưởng chế độ hưu trí là bắt đầu ngày đầu tiên của tháng liền kề sau thời điểm nghỉ hưu.",
+      "parent": 5,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 8,
+      "type": "khoan",
+      "number": "3",
+      "title": "Khoản 3",
+      "summary": "Trường hợp hồ sơ của người lao động không xác định được ngày, tháng sinh mà chỉ có năm sinh thì lấy ngày 01 tháng 01 của năm sinh để làm căn cứ xác định thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí.",
+      "content": "Trường hợp hồ sơ của người lao động không xác định được ngày, tháng sinh mà chỉ có năm sinh thì lấy ngày 01 tháng 01 của năm sinh để làm căn cứ xác định thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí.",
+      "parent": 5,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Thời điểm nghỉ hưu và thời điểm hưởng chế độ hưu trí"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        }
+      ]
+    },
+    {
+      "node_id": 9,
+      "type": "dieu",
+      "number": "4",
+      "title": "Tuổi nghỉ hưu trong điều kiện lao động bình thường",
+      "summary": "Tuổi nghỉ hưu trong điều kiện lao động bình thường\\nTuổi nghỉ hưu của người lao động trong điều kiện lao động bình thường theo khoản 2 Điều 169 của Bộ luật Lao động được quy định cụ thể như sau:",
+      "content": "Tuổi nghỉ hưu trong điều kiện lao động bình thường\\nTuổi nghỉ hưu của người lao động trong điều kiện lao động bình thường theo khoản 2 Điều 169 của Bộ luật Lao động được quy định cụ thể như sau:",
+      "parent": null,
+      "children": [
+        10,
+        11
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "4",
+          "title": "Tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        }
+      ]
+    },
+    {
+      "node_id": 10,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Kể từ ngày 01 tháng 01 năm 2021, tuổi nghỉ hưu của người lao động trong điều kiện lao động bình thường là đủ 60 tuổi 03 tháng đối với lao động nam và đủ 55 tuổi 04 tháng đối với lao động nữ; sau đó, cứ mỗi năm tăng thêm 03 tháng đối với lao động nam cho đến khi đủ 62 tuổi vào năm 2028 và cứ mỗi năm tăng thêm 04 tháng đối với lao động nữ cho đến khi đủ 60 tuổi vào năm 2035.",
+      "content": "Kể từ ngày 01 tháng 01 năm 2021, tuổi nghỉ hưu của người lao động trong điều kiện lao động bình thường là đủ 60 tuổi 03 tháng đối với lao động nam và đủ 55 tuổi 04 tháng đối với lao động nữ; sau đó, cứ mỗi năm tăng thêm 03 tháng đối với lao động nam cho đến khi đủ 62 tuổi vào năm 2028 và cứ mỗi năm tăng thêm 04 tháng đối với lao động nữ cho đến khi đủ 60 tuổi vào năm 2035.",
+      "parent": 9,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "4",
+          "title": "Tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 11,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Lộ trình điều chỉnh tuổi nghỉ hưu của người lao động quy định tại khoản 1 Điều này được thực hiện theo bảng dưới đây:\\nViệc đối chiếu tháng, năm sinh của người lao động tương ứng với tuổi nghỉ hưu quy định tại khoản này theo Phụ lục I ban hành kèm theo Nghị định này.",
+      "content": "Lộ trình điều chỉnh tuổi nghỉ hưu của người lao động quy định tại khoản 1 Điều này được thực hiện theo bảng dưới đây:\\nViệc đối chiếu tháng, năm sinh của người lao động tương ứng với tuổi nghỉ hưu quy định tại khoản này theo Phụ lục I ban hành kèm theo Nghị định này.",
+      "parent": 9,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "4",
+          "title": "Tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 12,
+      "type": "dieu",
+      "number": "5",
+      "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường",
+      "summary": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường\\nNghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường của người lao động theo khoản 3 Điều 169 của Bộ luật Lao động được quy định cụ thể như sau:",
+      "content": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường\\nNghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường của người lao động theo khoản 3 Điều 169 của Bộ luật Lao động được quy định cụ thể như sau:",
+      "parent": null,
+      "children": [
+        13,
+        18
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        }
+      ]
+    },
+    {
+      "node_id": 13,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Người lao động thuộc các trường hợp dưới đây có thể nghỉ hưu ở tuổi thấp hơn nhưng không quá 05 tuổi so với tuổi nghỉ hưu quy định tại Điều 4 của Nghị định này tại thời điểm nghỉ hưu, trừ trường hợp pháp luật có quy định khác:",
+      "content": "Người lao động thuộc các trường hợp dưới đây có thể nghỉ hưu ở tuổi thấp hơn nhưng không quá 05 tuổi so với tuổi nghỉ hưu quy định tại Điều 4 của Nghị định này tại thời điểm nghỉ hưu, trừ trường hợp pháp luật có quy định khác:",
+      "parent": 12,
+      "children": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 14,
+      "type": "diem",
+      "number": "a",
+      "title": "Điểm a",
+      "summary": "Người lao động có từ đủ 15 năm trở lên làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.",
+      "content": "Người lao động có từ đủ 15 năm trở lên làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.",
+      "parent": 13,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "a",
+          "title": "Điểm a"
+        }
+      ]
+    },
+    {
+      "node_id": 15,
+      "type": "diem",
+      "number": "b",
+      "title": "Điểm b",
+      "summary": "Người lao động có từ đủ 15 năm trở lên làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021.\\nBộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.",
+      "content": "Người lao động có từ đủ 15 năm trở lên làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021.\\nBộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.",
+      "parent": 13,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "b",
+          "title": "Điểm b"
+        }
+      ]
+    },
+    {
+      "node_id": 16,
+      "type": "diem",
+      "number": "c",
+      "title": "Điểm c",
+      "summary": "Người lao động bị suy giảm khả năng lao động từ 61% trở lên.",
+      "content": "Người lao động bị suy giảm khả năng lao động từ 61% trở lên.",
+      "parent": 13,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "c",
+          "title": "Điểm c"
+        }
+      ]
+    },
+    {
+      "node_id": 17,
+      "type": "diem",
+      "number": "d",
+      "title": "Điểm d",
+      "summary": "Người lao động có tổng thời gian làm nghề, công việc quy định tại điểm a và thời gian làm việc ở vùng quy định tại điểm b khoản này từ đủ 15 năm trở lên.",
+      "content": "Người lao động có tổng thời gian làm nghề, công việc quy định tại điểm a và thời gian làm việc ở vùng quy định tại điểm b khoản này từ đủ 15 năm trở lên.",
+      "parent": 13,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "d",
+          "title": "Điểm d"
+        }
+      ]
+    },
+    {
+      "node_id": 18,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Tuổi nghỉ hưu thấp nhất của người lao động quy định tại khoản 1 Điều này được thực hiện theo bảng dưới đây:\\nViệc đối chiếu tháng, năm sinh của người lao động tương ứng với tuổi nghỉ hưu quy định tại khoản này theo Phụ lục II ban hành kèm theo Nghị định này.",
+      "content": "Tuổi nghỉ hưu thấp nhất của người lao động quy định tại khoản 1 Điều này được thực hiện theo bảng dưới đây:\\nViệc đối chiếu tháng, năm sinh của người lao động tương ứng với tuổi nghỉ hưu quy định tại khoản này theo Phụ lục II ban hành kèm theo Nghị định này.",
+      "parent": 12,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 19,
+      "type": "dieu",
+      "number": "6",
+      "title": "Nghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường",
+      "summary": "Nghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường\\nNghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường của người lao động theo khoản 4 Điều 169 của Bộ luật Lao động được quy định cụ thể như sau:",
+      "content": "Nghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường\\nNghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường của người lao động theo khoản 4 Điều 169 của Bộ luật Lao động được quy định cụ thể như sau:",
+      "parent": null,
+      "children": [
+        20,
+        21
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "6",
+          "title": "Nghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        }
+      ]
+    },
+    {
+      "node_id": 20,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Người lao động có thể nghỉ hưu ở tuổi cao hơn khi thỏa thuận với người sử dụng lao động tiếp tục làm việc sau tuổi nghỉ hưu quy định tại Điều 4 của Nghị định này.",
+      "content": "Người lao động có thể nghỉ hưu ở tuổi cao hơn khi thỏa thuận với người sử dụng lao động tiếp tục làm việc sau tuổi nghỉ hưu quy định tại Điều 4 của Nghị định này.",
+      "parent": 19,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "6",
+          "title": "Nghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 21,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Việc chấm dứt hợp đồng lao động và giải quyết chế độ bảo hiểm xã hội đối với người lao động quy định tại khoản 1 Điều này thực hiện theo quy định tại Mục 3 Chương III của Bộ luật Lao động và quy định của pháp luật về bảo hiểm xã hội.",
+      "content": "Việc chấm dứt hợp đồng lao động và giải quyết chế độ bảo hiểm xã hội đối với người lao động quy định tại khoản 1 Điều này thực hiện theo quy định tại Mục 3 Chương III của Bộ luật Lao động và quy định của pháp luật về bảo hiểm xã hội.",
+      "parent": 19,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "6",
+          "title": "Nghỉ hưu ở tuổi cao hơn tuổi nghỉ hưu trong điều kiện lao động bình thường"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 22,
+      "type": "dieu",
+      "number": "7",
+      "title": "Quy định chuyển tiếp",
+      "summary": "Quy định chuyển tiếp",
+      "content": "Quy định chuyển tiếp",
+      "parent": null,
+      "children": [
+        23,
+        24,
+        25
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "7",
+          "title": "Quy định chuyển tiếp"
+        }
+      ]
+    },
+    {
+      "node_id": 23,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Từ ngày 01 tháng 01 năm 2021, các quy định của chế độ hưu trí gắn với điều kiện về tuổi hưởng lương hưu theo Điều 54, Điều 55, khoản 1 Điều 73 của Luật Bảo hiểm xã hội được thực hiện theo tuổi nghỉ hưu và điều kiện về tuổi hưởng lương hưu tại Điều 169, khoản 1 Điều 219 của Bộ luật Lao động và quy định tại Nghị định này.",
+      "content": "Từ ngày 01 tháng 01 năm 2021, các quy định của chế độ hưu trí gắn với điều kiện về tuổi hưởng lương hưu theo Điều 54, Điều 55, khoản 1 Điều 73 của Luật Bảo hiểm xã hội được thực hiện theo tuổi nghỉ hưu và điều kiện về tuổi hưởng lương hưu tại Điều 169, khoản 1 Điều 219 của Bộ luật Lao động và quy định tại Nghị định này.",
+      "parent": 22,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "7",
+          "title": "Quy định chuyển tiếp"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 24,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Đối với lao động nam sinh tháng 12 năm 1960 và lao động nữ sinh tháng 12 năm 1965 làm việc trong điều kiện lao động bình thường thì thời điểm nghỉ hưu là kết thúc ngày 31 tháng 12 năm 2020, thời điểm hưởng lương hưu là bắt đầu ngày 01 tháng 01 năm 2021.",
+      "content": "Đối với lao động nam sinh tháng 12 năm 1960 và lao động nữ sinh tháng 12 năm 1965 làm việc trong điều kiện lao động bình thường thì thời điểm nghỉ hưu là kết thúc ngày 31 tháng 12 năm 2020, thời điểm hưởng lương hưu là bắt đầu ngày 01 tháng 01 năm 2021.",
+      "parent": 22,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "7",
+          "title": "Quy định chuyển tiếp"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 25,
+      "type": "khoan",
+      "number": "3",
+      "title": "Khoản 3",
+      "summary": "Mốc tuổi để tính số năm nghỉ hưu trước tuổi làm cơ sở tính giảm tỷ lệ hưởng lương hưu quy định tại khoản 3 Điều 56 của Luật Bảo hiểm xã hội được xác định như sau:",
+      "content": "Mốc tuổi để tính số năm nghỉ hưu trước tuổi làm cơ sở tính giảm tỷ lệ hưởng lương hưu quy định tại khoản 3 Điều 56 của Luật Bảo hiểm xã hội được xác định như sau:",
+      "parent": 22,
+      "children": [
+        26,
+        27
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "7",
+          "title": "Quy định chuyển tiếp"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        }
+      ]
+    },
+    {
+      "node_id": 26,
+      "type": "diem",
+      "number": "a",
+      "title": "Điểm a",
+      "summary": "Đối với người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật Bảo hiểm xã hội\\nNgười lao động trong điều kiện lao động bình thường thì lấy mốc tuổi theo điểm a khoản 1 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 4 của Nghị định này.\\nNgười lao động làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm hoặc làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021 thì lấy mốc tuổi theo điểm b khoản 1 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 5 của Nghị định này.\\nNgười lao động làm công việc khai thác than trong hầm lò theo quy định tại Phụ lục III ban hành kèm theo Nghị định này thì lấy mốc tuổi giảm 10 tuổi so với tuổi quy định tại điểm a khoản 1 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 4 của Nghị định này.",
+      "content": "Đối với người lao động quy định tại các điểm a, b, c, d, g, h và i khoản 1 Điều 2 của Luật Bảo hiểm xã hội\\nNgười lao động trong điều kiện lao động bình thường thì lấy mốc tuổi theo điểm a khoản 1 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 4 của Nghị định này.\\nNgười lao động làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm hoặc làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021 thì lấy mốc tuổi theo điểm b khoản 1 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 5 của Nghị định này.\\nNgười lao động làm công việc khai thác than trong hầm lò theo quy định tại Phụ lục III ban hành kèm theo Nghị định này thì lấy mốc tuổi giảm 10 tuổi so với tuổi quy định tại điểm a khoản 1 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 4 của Nghị định này.",
+      "parent": 25,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "7",
+          "title": "Quy định chuyển tiếp"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        },
+        {
+          "type": "diem",
+          "number": "a",
+          "title": "Điểm a"
+        }
+      ]
+    },
+    {
+      "node_id": 27,
+      "type": "diem",
+      "number": "b",
+      "title": "Điểm b",
+      "summary": "Đối với người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật Bảo hiểm xã hội\\nNgười lao động trong điều kiện lao động bình thường thì lấy mốc tuổi theo điểm a khoản 2 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 4 của Nghị định này.\\nNgười lao động làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm hoặc làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021 thì lấy mốc tuổi theo điểm b khoản 2 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 5 của Nghị định này.",
+      "content": "Đối với người lao động quy định tại điểm đ và điểm e khoản 1 Điều 2 của Luật Bảo hiểm xã hội\\nNgười lao động trong điều kiện lao động bình thường thì lấy mốc tuổi theo điểm a khoản 2 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 4 của Nghị định này.\\nNgười lao động làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm hoặc làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021 thì lấy mốc tuổi theo điểm b khoản 2 Điều 54 của Luật Bảo hiểm xã hội được sửa đổi, bổ sung tại điểm a khoản 1 Điều 219 của Bộ luật Lao động và Điều 5 của Nghị định này.",
+      "parent": 25,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "7",
+          "title": "Quy định chuyển tiếp"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        },
+        {
+          "type": "diem",
+          "number": "b",
+          "title": "Điểm b"
+        }
+      ]
+    },
+    {
+      "node_id": 28,
+      "type": "dieu",
+      "number": "8",
+      "title": "Hiệu lực thi hành",
+      "summary": "Hiệu lực thi hành",
+      "content": "Hiệu lực thi hành",
+      "parent": null,
+      "children": [
+        29,
+        30
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "8",
+          "title": "Hiệu lực thi hành"
+        }
+      ]
+    },
+    {
+      "node_id": 29,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+      "content": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.",
+      "parent": 28,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "8",
+          "title": "Hiệu lực thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 30,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Kể từ ngày Nghị định này có hiệu lực thi hành, các quy định trước đây trái với Nghị định này và các quy định sau đây hết hiệu lực:",
+      "content": "Kể từ ngày Nghị định này có hiệu lực thi hành, các quy định trước đây trái với Nghị định này và các quy định sau đây hết hiệu lực:",
+      "parent": 28,
+      "children": [
+        31,
+        32,
+        33
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "8",
+          "title": "Hiệu lực thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 31,
+      "type": "diem",
+      "number": "a",
+      "title": "Điểm a",
+      "summary": "Điều 6; khoản 3 Điều 7 và khoản 2 Điều 11 của Nghị định số 115/2015/NĐ-CP ngày 11 tháng 11 năm 2015 của Chính phủ quy định chi tiết một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc.",
+      "content": "Điều 6; khoản 3 Điều 7 và khoản 2 Điều 11 của Nghị định số 115/2015/NĐ-CP ngày 11 tháng 11 năm 2015 của Chính phủ quy định chi tiết một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc.",
+      "parent": 30,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "8",
+          "title": "Hiệu lực thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        },
+        {
+          "type": "diem",
+          "number": "a",
+          "title": "Điểm a"
+        }
+      ]
+    },
+    {
+      "node_id": 32,
+      "type": "diem",
+      "number": "b",
+      "title": "Điểm b",
+      "summary": "Điểm a khoản 2 Điều 5 của Nghị định số 134/2015/NĐ-CP ngày 29 tháng 12 năm 2015 của Chính phủ quy định chi tiết một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội tự nguyện.",
+      "content": "Điểm a khoản 2 Điều 5 của Nghị định số 134/2015/NĐ-CP ngày 29 tháng 12 năm 2015 của Chính phủ quy định chi tiết một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội tự nguyện.",
+      "parent": 30,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "8",
+          "title": "Hiệu lực thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        },
+        {
+          "type": "diem",
+          "number": "b",
+          "title": "Điểm b"
+        }
+      ]
+    },
+    {
+      "node_id": 33,
+      "type": "diem",
+      "number": "c",
+      "title": "Điểm c",
+      "summary": "Các điểm a, b khoản 1 Điều 8; khoản 3 Điều 9 và khoản 2 Điều 12 của Nghị định số 33/2016/NĐ-CP ngày 10 tháng 5 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc đối với quân nhân, công an nhân dân và người làm công tác cơ yếu hưởng lương như đối với quân nhân.",
+      "content": "Các điểm a, b khoản 1 Điều 8; khoản 3 Điều 9 và khoản 2 Điều 12 của Nghị định số 33/2016/NĐ-CP ngày 10 tháng 5 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo hiểm xã hội về bảo hiểm xã hội bắt buộc đối với quân nhân, công an nhân dân và người làm công tác cơ yếu hưởng lương như đối với quân nhân.",
+      "parent": 30,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "8",
+          "title": "Hiệu lực thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        },
+        {
+          "type": "diem",
+          "number": "c",
+          "title": "Điểm c"
+        }
+      ]
+    },
+    {
+      "node_id": 34,
+      "type": "dieu",
+      "number": "9",
+      "title": "Trách nhiệm hướng dẫn thi hành",
+      "summary": "Trách nhiệm hướng dẫn thi hành\\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./\\nPHỤ LỤC I\\nLỘ TRÌNH TUỔI NGHỈ HƯU TRONG ĐIỀU KIỆN LAO ĐỘNG BÌNH THƯỜNG GẮN VỚI THÁNG, NĂM SINH TƯƠNG ỨNG\n(Ban hành kèm theo Nghị định số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của Chính phủ)\\nPHỤ LỤC II\\nTUỔI NGHỈ HƯU THẤP NHẤT GẮN VỚI THÁNG, NĂM SINH TƯƠNG ỨNG\n(Ban hành kèm theo Nghị định số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của Chính phủ)\\nPHỤ LỤC III\\nCÔNG VIỆC KHAI THÁC THAN TRONG HẦM LÒ\n(Ban hành kèm theo Nghị định số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của Chính phủ)",
+      "content": "Trách nhiệm hướng dẫn thi hành\\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./\\nPHỤ LỤC I\\nLỘ TRÌNH TUỔI NGHỈ HƯU TRONG ĐIỀU KIỆN LAO ĐỘNG BÌNH THƯỜNG GẮN VỚI THÁNG, NĂM SINH TƯƠNG ỨNG\n(Ban hành kèm theo Nghị định số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của Chính phủ)\\nPHỤ LỤC II\\nTUỔI NGHỈ HƯU THẤP NHẤT GẮN VỚI THÁNG, NĂM SINH TƯƠNG ỨNG\n(Ban hành kèm theo Nghị định số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của Chính phủ)\\nPHỤ LỤC III\\nCÔNG VIỆC KHAI THÁC THAN TRONG HẦM LÒ\n(Ban hành kèm theo Nghị định số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của Chính phủ)",
+      "parent": null,
+      "children": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        }
+      ]
+    },
+    {
+      "node_id": 35,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Khai thác mỏ hầm lò.",
+      "content": "Khai thác mỏ hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 36,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Khoan đá bằng búa máy cầm tay trong hầm lò.",
+      "content": "Khoan đá bằng búa máy cầm tay trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 37,
+      "type": "khoan",
+      "number": "3",
+      "title": "Khoản 3",
+      "summary": "Đội viên cứu hộ mỏ.",
+      "content": "Đội viên cứu hộ mỏ.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        }
+      ]
+    },
+    {
+      "node_id": 38,
+      "type": "khoan",
+      "number": "4",
+      "title": "Khoản 4",
+      "summary": "Sửa chữa cơ điện trong hầm lò.",
+      "content": "Sửa chữa cơ điện trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "4",
+          "title": "Khoản 4"
+        }
+      ]
+    },
+    {
+      "node_id": 39,
+      "type": "khoan",
+      "number": "5",
+      "title": "Khoản 5",
+      "summary": "Vận hành trạm quạt khí nén, điện, diezel, trạm xạc ắc quy trong hầm lò.",
+      "content": "Vận hành trạm quạt khí nén, điện, diezel, trạm xạc ắc quy trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "5",
+          "title": "Khoản 5"
+        }
+      ]
+    },
+    {
+      "node_id": 40,
+      "type": "khoan",
+      "number": "6",
+      "title": "Khoản 6",
+      "summary": "Thợ sắt, thợ thoát nước trong hầm lò.",
+      "content": "Thợ sắt, thợ thoát nước trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "6",
+          "title": "Khoản 6"
+        }
+      ]
+    },
+    {
+      "node_id": 41,
+      "type": "khoan",
+      "number": "7",
+      "title": "Khoản 7",
+      "summary": "Vận tải than trong hầm lò.",
+      "content": "Vận tải than trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "7",
+          "title": "Khoản 7"
+        }
+      ]
+    },
+    {
+      "node_id": 42,
+      "type": "khoan",
+      "number": "8",
+      "title": "Khoản 8",
+      "summary": "Đo khí, đo gió, trực cửa gió, trắc địa, KCS trong hầm lò.",
+      "content": "Đo khí, đo gió, trực cửa gió, trắc địa, KCS trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "8",
+          "title": "Khoản 8"
+        }
+      ]
+    },
+    {
+      "node_id": 43,
+      "type": "khoan",
+      "number": "9",
+      "title": "Khoản 9",
+      "summary": "Công nhân vận hành, sửa chữa các thiết bị trong hầm lò.",
+      "content": "Công nhân vận hành, sửa chữa các thiết bị trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "9",
+          "title": "Khoản 9"
+        }
+      ]
+    },
+    {
+      "node_id": 44,
+      "type": "khoan",
+      "number": "10",
+      "title": "Khoản 10",
+      "summary": "Vận hành và phụ tàu điện, tàu ắc quy trong hầm lò.",
+      "content": "Vận hành và phụ tàu điện, tàu ắc quy trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "10",
+          "title": "Khoản 10"
+        }
+      ]
+    },
+    {
+      "node_id": 45,
+      "type": "khoan",
+      "number": "11",
+      "title": "Khoản 11",
+      "summary": "Vận hành, sửa chữa, nạp ắc quy trong hầm lò.",
+      "content": "Vận hành, sửa chữa, nạp ắc quy trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "11",
+          "title": "Khoản 11"
+        }
+      ]
+    },
+    {
+      "node_id": 46,
+      "type": "khoan",
+      "number": "12",
+      "title": "Khoản 12",
+      "summary": "Nghiệm thu các sản phẩm trong hầm lò.",
+      "content": "Nghiệm thu các sản phẩm trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "12",
+          "title": "Khoản 12"
+        }
+      ]
+    },
+    {
+      "node_id": 47,
+      "type": "khoan",
+      "number": "13",
+      "title": "Khoản 13",
+      "summary": "Thủ kho các loại trong hầm lò.",
+      "content": "Thủ kho các loại trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "13",
+          "title": "Khoản 13"
+        }
+      ]
+    },
+    {
+      "node_id": 48,
+      "type": "khoan",
+      "number": "14",
+      "title": "Khoản 14",
+      "summary": "Bảo vệ kho trong hầm lò.",
+      "content": "Bảo vệ kho trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "14",
+          "title": "Khoản 14"
+        }
+      ]
+    },
+    {
+      "node_id": 49,
+      "type": "khoan",
+      "number": "15",
+      "title": "Khoản 15",
+      "summary": "Quét dọn hầm vệ sinh, nạo vét bùn trong hầm lò.",
+      "content": "Quét dọn hầm vệ sinh, nạo vét bùn trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "15",
+          "title": "Khoản 15"
+        }
+      ]
+    },
+    {
+      "node_id": 50,
+      "type": "khoan",
+      "number": "16",
+      "title": "Khoản 16",
+      "summary": "Vận chuyển vật liệu trong hầm lò.",
+      "content": "Vận chuyển vật liệu trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "16",
+          "title": "Khoản 16"
+        }
+      ]
+    },
+    {
+      "node_id": 51,
+      "type": "khoan",
+      "number": "17",
+      "title": "Khoản 17",
+      "summary": "Trực gác tín hiệu trong hầm lò.",
+      "content": "Trực gác tín hiệu trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "17",
+          "title": "Khoản 17"
+        }
+      ]
+    },
+    {
+      "node_id": 52,
+      "type": "khoan",
+      "number": "18",
+      "title": "Khoản 18",
+      "summary": "Phục vụ bồi dưỡng trong hầm lò.",
+      "content": "Phục vụ bồi dưỡng trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "18",
+          "title": "Khoản 18"
+        }
+      ]
+    },
+    {
+      "node_id": 53,
+      "type": "khoan",
+      "number": "19",
+      "title": "Khoản 19",
+      "summary": "Lắp đặt, sửa chữa hệ thống thông tin liên lạc trong hầm lò.",
+      "content": "Lắp đặt, sửa chữa hệ thống thông tin liên lạc trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "19",
+          "title": "Khoản 19"
+        }
+      ]
+    },
+    {
+      "node_id": 54,
+      "type": "khoan",
+      "number": "20",
+      "title": "Khoản 20",
+      "summary": "Vận hành trạm mạng trong hầm lò.",
+      "content": "Vận hành trạm mạng trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "20",
+          "title": "Khoản 20"
+        }
+      ]
+    },
+    {
+      "node_id": 55,
+      "type": "khoan",
+      "number": "21",
+      "title": "Khoản 21",
+      "summary": "Trực gác cửa gió trong hầm lò.",
+      "content": "Trực gác cửa gió trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "21",
+          "title": "Khoản 21"
+        }
+      ]
+    },
+    {
+      "node_id": 56,
+      "type": "khoan",
+      "number": "22",
+      "title": "Khoản 22",
+      "summary": "Chỉ đạo kỹ thuật trực tiếp trong hầm lò.",
+      "content": "Chỉ đạo kỹ thuật trực tiếp trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "22",
+          "title": "Khoản 22"
+        }
+      ]
+    },
+    {
+      "node_id": 57,
+      "type": "khoan",
+      "number": "23",
+      "title": "Khoản 23",
+      "summary": "Chỉ đạo sản xuất trực tiếp trong hầm lò (quản đốc, phó quản đốc, đội trưởng lò, lò trưởng).",
+      "content": "Chỉ đạo sản xuất trực tiếp trong hầm lò (quản đốc, phó quản đốc, đội trưởng lò, lò trưởng).",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "23",
+          "title": "Khoản 23"
+        }
+      ]
+    },
+    {
+      "node_id": 58,
+      "type": "khoan",
+      "number": "24",
+      "title": "Khoản 24",
+      "summary": "Nhân viên, công nhân giám sát an toàn trong hầm lò.",
+      "content": "Nhân viên, công nhân giám sát an toàn trong hầm lò.",
+      "parent": 34,
+      "children": [],
+      "path": [
+        {
+          "type": "dieu",
+          "number": "9",
+          "title": "Trách nhiệm hướng dẫn thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "24",
+          "title": "Khoản 24"
+        }
+      ]
+    }
+  ]
+}

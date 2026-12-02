@@ -1,0 +1,26 @@
+{
+  "source_files": [
+    "CroweLAW.docx",
+    "DaiHocLuatHaNoi.docx",
+    "TTDTTPHaiPhong.docx"
+  ],
+  "documents_after_cleaning": 3,
+  "chunks": 58,
+  "chunk_tokens_config": 256,
+  "padding": "không pad",
+  "preprocessing": "underthesea.word_tokenize(format=text) cho cả tài liệu và truy vấn",
+  "embeddings_normalized": true,
+  "model_name": "bkai-foundation-models/vietnamese-bi-encoder",
+  "model_max_seq_length": 256,
+  "embedding_dimension": 768,
+  "outputs": {
+    "chunks_json": "processed\\chunks.json",
+    "embeddings_npy": "processed\\embeddings.npy",
+    "vector_store_npz": "processed\\vector_store.npz"
+  },
+  "chunks_per_site": {
+    "https://www.crowe.com/vn/vi-vn/news/new-contents-of-labor-code-2019": 6,
+    "https://plkt.hlu.edu.vn/SubNews/Details/21349": 30,
+    "https://pbgdpl.haiphong.gov.vn/Hoi-dap-phap-luat/Hoi---dap-Bo-luat-Lao-dong-nam-2019-52906.html": 22
+  }
+}

@@ -1,0 +1,1159 @@
+{
+  "metadata": {
+    "so_luat": "83/2022/NĐ-CP",
+    "date": "20/10/2022",
+    "document_type": "nghi_dinh",
+    "related_articles": "Khoản 4 điều 169 bộ luật lao động 2019",
+    "summary": "Nghị định 83/2022/NĐ-CP quy định chi tiết về việc nghỉ hưu ở độ tuổi cao hơn đối với cán bộ, công chức giữ chức vụ lãnh đạo, quản lý. Văn bản xác định rõ đối tượng áp dụng, các nguyên tắc thực hiện và thời gian công tác kéo dài khi nghỉ hưu ở tuổi cao hơn.",
+    "keywords": [
+      "Nghị định 83/2022/NĐ-CP",
+      "nghỉ hưu ở tuổi cao hơn",
+      "tuổi nghỉ hưu",
+      "cán bộ công chức",
+      "lãnh đạo quản lý",
+      "chức vụ lãnh đạo",
+      "thời gian công tác",
+      "kéo dài tuổi nghỉ hưu",
+      "nguyên tắc nghỉ hưu",
+      "Điều 169 Bộ luật Lao động",
+      "chế độ hưu trí",
+      "công chức lãnh đạo"
+    ],
+    "source_file": "83_2022_ND-CP_532833.docx"
+  },
+  "nodes": [
+    {
+      "node_id": 1,
+      "type": "chuong",
+      "number": "I",
+      "title": "QUY ĐỊNH CHUNG",
+      "summary": "QUY ĐỊNH CHUNG",
+      "content": "QUY ĐỊNH CHUNG",
+      "parent": null,
+      "children": [
+        2,
+        3
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        }
+      ]
+    },
+    {
+      "node_id": 2,
+      "type": "dieu",
+      "number": "1",
+      "title": "Phạm vi điều chỉnh",
+      "summary": "Phạm vi điều chỉnh\\nNghị định này quy định về nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức giữ chức vụ lãnh đạo, quản lý.",
+      "content": "Phạm vi điều chỉnh\\nNghị định này quy định về nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức giữ chức vụ lãnh đạo, quản lý.",
+      "parent": 1,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "1",
+          "title": "Phạm vi điều chỉnh"
+        }
+      ]
+    },
+    {
+      "node_id": 3,
+      "type": "dieu",
+      "number": "2",
+      "title": "Đối tượng áp dụng",
+      "summary": "Đối tượng áp dụng",
+      "content": "Đối tượng áp dụng",
+      "parent": 1,
+      "children": [
+        4,
+        21,
+        22
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        }
+      ]
+    },
+    {
+      "node_id": 4,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Cán bộ, công chức nữ giữ các chức vụ, chức danh dưới đây:",
+      "content": "Cán bộ, công chức nữ giữ các chức vụ, chức danh dưới đây:",
+      "parent": 3,
+      "children": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 5,
+      "type": "diem",
+      "number": "a",
+      "title": "Điểm a",
+      "summary": "Phó Trưởng ban, cơ quan Đảng ở trung ương; Phó Giám đốc Học viện Chính trị Quốc gia Hồ Chí Minh, Phó Tổng Biên tập Báo Nhân dân, Phó Tổng Biên tập Tạp chí Cộng sản;",
+      "content": "Phó Trưởng ban, cơ quan Đảng ở trung ương; Phó Giám đốc Học viện Chính trị Quốc gia Hồ Chí Minh, Phó Tổng Biên tập Báo Nhân dân, Phó Tổng Biên tập Tạp chí Cộng sản;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "a",
+          "title": "Điểm a"
+        }
+      ]
+    },
+    {
+      "node_id": 6,
+      "type": "diem",
+      "number": "b",
+      "title": "Điểm b",
+      "summary": "Phó Chủ tịch Ủy ban trung ương Mặt trận Tổ quốc Việt Nam;",
+      "content": "Phó Chủ tịch Ủy ban trung ương Mặt trận Tổ quốc Việt Nam;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "b",
+          "title": "Điểm b"
+        }
+      ]
+    },
+    {
+      "node_id": 7,
+      "type": "diem",
+      "number": "c",
+      "title": "Điểm c",
+      "summary": "Phó Chủ tịch Hội đồng Dân tộc, Phó Chủ nhiệm các Ủy ban của Quốc hội, Phó Chủ nhiệm Văn phòng Quốc hội;",
+      "content": "Phó Chủ tịch Hội đồng Dân tộc, Phó Chủ nhiệm các Ủy ban của Quốc hội, Phó Chủ nhiệm Văn phòng Quốc hội;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "c",
+          "title": "Điểm c"
+        }
+      ]
+    },
+    {
+      "node_id": 8,
+      "type": "diem",
+      "number": "d",
+      "title": "Điểm d",
+      "summary": "Phó Chánh án Tòa án nhân dân tối cao, Phó Viện trưởng Viện Kiểm sát nhân dân tối cao;",
+      "content": "Phó Chánh án Tòa án nhân dân tối cao, Phó Viện trưởng Viện Kiểm sát nhân dân tối cao;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "d",
+          "title": "Điểm d"
+        }
+      ]
+    },
+    {
+      "node_id": 9,
+      "type": "diem",
+      "number": "đ",
+      "title": "Điểm đ",
+      "summary": "Thứ trưởng, cấp phó của người đứng đầu cơ quan ngang bộ;",
+      "content": "Thứ trưởng, cấp phó của người đứng đầu cơ quan ngang bộ;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "đ",
+          "title": "Điểm đ"
+        }
+      ]
+    },
+    {
+      "node_id": 10,
+      "type": "diem",
+      "number": "e",
+      "title": "Điểm e",
+      "summary": "Phó Chủ nhiệm Văn phòng Chủ tịch nước, Phó Tổng Kiểm toán Nhà nước;",
+      "content": "Phó Chủ nhiệm Văn phòng Chủ tịch nước, Phó Tổng Kiểm toán Nhà nước;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "e",
+          "title": "Điểm e"
+        }
+      ]
+    },
+    {
+      "node_id": 11,
+      "type": "diem",
+      "number": "g",
+      "title": "Điểm g",
+      "summary": "Phó trưởng các tổ chức chính trị - xã hội ở trung ương;",
+      "content": "Phó trưởng các tổ chức chính trị - xã hội ở trung ương;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "g",
+          "title": "Điểm g"
+        }
+      ]
+    },
+    {
+      "node_id": 12,
+      "type": "diem",
+      "number": "h",
+      "title": "Điểm h",
+      "summary": "Phó Bí thư tỉnh ủy, thành ủy, đảng ủy khối trực thuộc trung ương; Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương;",
+      "content": "Phó Bí thư tỉnh ủy, thành ủy, đảng ủy khối trực thuộc trung ương; Chủ tịch Hội đồng nhân dân, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "h",
+          "title": "Điểm h"
+        }
+      ]
+    },
+    {
+      "node_id": 13,
+      "type": "diem",
+      "number": "i",
+      "title": "Điểm i",
+      "summary": "Ủy viên Ủy ban Kiểm tra Trung ương;",
+      "content": "Ủy viên Ủy ban Kiểm tra Trung ương;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "i",
+          "title": "Điểm i"
+        }
+      ]
+    },
+    {
+      "node_id": 14,
+      "type": "diem",
+      "number": "k",
+      "title": "Điểm k",
+      "summary": "Giám đốc Nhà xuất bản Chính trị quốc gia Sự thật;",
+      "content": "Giám đốc Nhà xuất bản Chính trị quốc gia Sự thật;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "k",
+          "title": "Điểm k"
+        }
+      ]
+    },
+    {
+      "node_id": 15,
+      "type": "diem",
+      "number": "l",
+      "title": "Điểm l",
+      "summary": "Viện trưởng Viện Nghiên cứu lập pháp thuộc Ủy ban Thường vụ Quốc hội;",
+      "content": "Viện trưởng Viện Nghiên cứu lập pháp thuộc Ủy ban Thường vụ Quốc hội;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "l",
+          "title": "Điểm l"
+        }
+      ]
+    },
+    {
+      "node_id": 16,
+      "type": "diem",
+      "number": "m",
+      "title": "Điểm m",
+      "summary": "Giám đốc Đại học Quốc gia Hà Nội, Giám đốc Đại học Quốc gia Thành phố Hồ Chí Minh, Tổng giám đốc Bảo hiểm xã hội Việt Nam, Trưởng ban Ban quản lý Lăng Chủ tịch Hồ Chí Minh, Chủ tịch Ủy ban giám sát tài chính Quốc gia; Phó Chủ tịch Ủy ban Quản lý vốn nhà nước tại doanh nghiệp;",
+      "content": "Giám đốc Đại học Quốc gia Hà Nội, Giám đốc Đại học Quốc gia Thành phố Hồ Chí Minh, Tổng giám đốc Bảo hiểm xã hội Việt Nam, Trưởng ban Ban quản lý Lăng Chủ tịch Hồ Chí Minh, Chủ tịch Ủy ban giám sát tài chính Quốc gia; Phó Chủ tịch Ủy ban Quản lý vốn nhà nước tại doanh nghiệp;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "m",
+          "title": "Điểm m"
+        }
+      ]
+    },
+    {
+      "node_id": 17,
+      "type": "diem",
+      "number": "n",
+      "title": "Điểm n",
+      "summary": "Phó Chủ tịch Hội đồng nhân dân, Phó Chủ tịch Ủy ban nhân dân thành phố Hà Nội và Thành phố Hồ Chí Minh;",
+      "content": "Phó Chủ tịch Hội đồng nhân dân, Phó Chủ tịch Ủy ban nhân dân thành phố Hà Nội và Thành phố Hồ Chí Minh;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "n",
+          "title": "Điểm n"
+        }
+      ]
+    },
+    {
+      "node_id": 18,
+      "type": "diem",
+      "number": "o",
+      "title": "Điểm o",
+      "summary": "Ủy viên Thường trực Hội đồng Dân tộc và các Ủy ban của Quốc hội;",
+      "content": "Ủy viên Thường trực Hội đồng Dân tộc và các Ủy ban của Quốc hội;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "o",
+          "title": "Điểm o"
+        }
+      ]
+    },
+    {
+      "node_id": 19,
+      "type": "diem",
+      "number": "p",
+      "title": "Điểm p",
+      "summary": "Ủy viên Ban Thường vụ kiêm Trưởng các Ban đảng của Thành ủy thành phố Hà Nội và Thành phố Hồ Chí Minh;",
+      "content": "Ủy viên Ban Thường vụ kiêm Trưởng các Ban đảng của Thành ủy thành phố Hà Nội và Thành phố Hồ Chí Minh;",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "p",
+          "title": "Điểm p"
+        }
+      ]
+    },
+    {
+      "node_id": 20,
+      "type": "diem",
+      "number": "q",
+      "title": "Điểm q",
+      "summary": "Ủy viên Ban Thường vụ tỉnh ủy, thành ủy là người dân tộc thiểu số.",
+      "content": "Ủy viên Ban Thường vụ tỉnh ủy, thành ủy là người dân tộc thiểu số.",
+      "parent": 4,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        },
+        {
+          "type": "diem",
+          "number": "q",
+          "title": "Điểm q"
+        }
+      ]
+    },
+    {
+      "node_id": 21,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Công chức được bổ nhiệm chức danh Thẩm phán Tòa án nhân dân tối cao, Kiểm sát viên Viện kiểm sát nhân dân tối cao.",
+      "content": "Công chức được bổ nhiệm chức danh Thẩm phán Tòa án nhân dân tối cao, Kiểm sát viên Viện kiểm sát nhân dân tối cao.",
+      "parent": 3,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 22,
+      "type": "khoan",
+      "number": "3",
+      "title": "Khoản 3",
+      "summary": "Nghị định này không áp dụng đối với các đối tượng sau:",
+      "content": "Nghị định này không áp dụng đối với các đối tượng sau:",
+      "parent": 3,
+      "children": [
+        23,
+        24,
+        25
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        }
+      ]
+    },
+    {
+      "node_id": 23,
+      "type": "diem",
+      "number": "a",
+      "title": "Điểm a",
+      "summary": "Cán bộ giữ chức vụ từ Bộ trưởng hoặc tương đương trở lên;",
+      "content": "Cán bộ giữ chức vụ từ Bộ trưởng hoặc tương đương trở lên;",
+      "parent": 22,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        },
+        {
+          "type": "diem",
+          "number": "a",
+          "title": "Điểm a"
+        }
+      ]
+    },
+    {
+      "node_id": 24,
+      "type": "diem",
+      "number": "b",
+      "title": "Điểm b",
+      "summary": "Cán bộ, công chức quy định tại khoản 1 Điều này là Ủy viên Trung ương Đảng;",
+      "content": "Cán bộ, công chức quy định tại khoản 1 Điều này là Ủy viên Trung ương Đảng;",
+      "parent": 22,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        },
+        {
+          "type": "diem",
+          "number": "b",
+          "title": "Điểm b"
+        }
+      ]
+    },
+    {
+      "node_id": 25,
+      "type": "diem",
+      "number": "c",
+      "title": "Điểm c",
+      "summary": "Trợ lý, thư ký của Tổng Bí thư, Chủ tịch nước, Thủ tướng Chính phủ, Chủ tịch Quốc hội, Thường trực Ban Bí thư, Ủy viên Bộ Chính trị, Ủy viên Ban Bí thư, Phó Chủ tịch nước, Phó Thủ tướng Chính phủ, Phó Chủ tịch Quốc hội.\\nViệc nghỉ hưu ở tuổi cao hơn đối với các trường hợp quy định tại khoản này thực hiện theo quy định của cơ quan có thẩm quyền của Đảng.",
+      "content": "Trợ lý, thư ký của Tổng Bí thư, Chủ tịch nước, Thủ tướng Chính phủ, Chủ tịch Quốc hội, Thường trực Ban Bí thư, Ủy viên Bộ Chính trị, Ủy viên Ban Bí thư, Phó Chủ tịch nước, Phó Thủ tướng Chính phủ, Phó Chủ tịch Quốc hội.\\nViệc nghỉ hưu ở tuổi cao hơn đối với các trường hợp quy định tại khoản này thực hiện theo quy định của cơ quan có thẩm quyền của Đảng.",
+      "parent": 22,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "I",
+          "title": "QUY ĐỊNH CHUNG"
+        },
+        {
+          "type": "dieu",
+          "number": "2",
+          "title": "Đối tượng áp dụng"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        },
+        {
+          "type": "diem",
+          "number": "c",
+          "title": "Điểm c"
+        }
+      ]
+    },
+    {
+      "node_id": 26,
+      "type": "chuong",
+      "number": "II",
+      "title": "QUY ĐỊNH CỤ THỂ",
+      "summary": "QUY ĐỊNH CỤ THỂ",
+      "content": "QUY ĐỊNH CỤ THỂ",
+      "parent": null,
+      "children": [
+        27,
+        32
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        }
+      ]
+    },
+    {
+      "node_id": 27,
+      "type": "dieu",
+      "number": "3",
+      "title": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn",
+      "summary": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn",
+      "content": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn",
+      "parent": 26,
+      "children": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn"
+        }
+      ]
+    },
+    {
+      "node_id": 28,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Bảo đảm khách quan, công bằng, công khai và đúng quy định.",
+      "content": "Bảo đảm khách quan, công bằng, công khai và đúng quy định.",
+      "parent": 27,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 29,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Cơ quan có thẩm quyền quyết định nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức theo quy định tại Nghị định này nhưng phải bảo đảm tuổi nghỉ hưu không vượt quá 65 tuổi đối với nam và 60 tuổi đối với nữ.",
+      "content": "Cơ quan có thẩm quyền quyết định nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức theo quy định tại Nghị định này nhưng phải bảo đảm tuổi nghỉ hưu không vượt quá 65 tuổi đối với nam và 60 tuổi đối với nữ.",
+      "parent": 27,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 30,
+      "type": "khoan",
+      "number": "3",
+      "title": "Khoản 3",
+      "summary": "Cán bộ, công chức quy định tại khoản 1 Điều 2 Nghị định này khi được cơ quan có thẩm quyền quyết định nghỉ hưu ở tuổi cao hơn vẫn tiếp tục giữ chức vụ lãnh đạo, quản lý.",
+      "content": "Cán bộ, công chức quy định tại khoản 1 Điều 2 Nghị định này khi được cơ quan có thẩm quyền quyết định nghỉ hưu ở tuổi cao hơn vẫn tiếp tục giữ chức vụ lãnh đạo, quản lý.",
+      "parent": 27,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn"
+        },
+        {
+          "type": "khoan",
+          "number": "3",
+          "title": "Khoản 3"
+        }
+      ]
+    },
+    {
+      "node_id": 31,
+      "type": "khoan",
+      "number": "4",
+      "title": "Khoản 4",
+      "summary": "Trong thời gian thực hiện chính sách nghỉ hưu ở tuổi cao hơn, nếu cán bộ, công chức có nguyện vọng nghỉ làm việc thì được giải quyết chế độ hưu trí theo quy định của pháp luật.",
+      "content": "Trong thời gian thực hiện chính sách nghỉ hưu ở tuổi cao hơn, nếu cán bộ, công chức có nguyện vọng nghỉ làm việc thì được giải quyết chế độ hưu trí theo quy định của pháp luật.",
+      "parent": 27,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "3",
+          "title": "Nguyên tắc thực hiện nghỉ hưu ở độ tuổi cao hơn"
+        },
+        {
+          "type": "khoan",
+          "number": "4",
+          "title": "Khoản 4"
+        }
+      ]
+    },
+    {
+      "node_id": 32,
+      "type": "dieu",
+      "number": "4",
+      "title": "Thời gian công tác khi nghỉ hưu ở tuổi cao hơn",
+      "summary": "Thời gian công tác khi nghỉ hưu ở tuổi cao hơn",
+      "content": "Thời gian công tác khi nghỉ hưu ở tuổi cao hơn",
+      "parent": 26,
+      "children": [
+        33,
+        34
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "4",
+          "title": "Thời gian công tác khi nghỉ hưu ở tuổi cao hơn"
+        }
+      ]
+    },
+    {
+      "node_id": 33,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Đối với cán bộ, công chức quy định tại khoản 1 Điều 2 Nghị định này, thời gian công tác khi nghỉ hưu ở tuổi cao hơn không vượt quá 60 tuổi.",
+      "content": "Đối với cán bộ, công chức quy định tại khoản 1 Điều 2 Nghị định này, thời gian công tác khi nghỉ hưu ở tuổi cao hơn không vượt quá 60 tuổi.",
+      "parent": 32,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "4",
+          "title": "Thời gian công tác khi nghỉ hưu ở tuổi cao hơn"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 34,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Đối với các trường hợp quy định tại khoản 2 Điều 2 Nghị định này, thời gian công tác khi nghỉ hưu ở tuổi cao hơn không quá 65 tuổi đối với nam và 60 tuổi đối với nữ.",
+      "content": "Đối với các trường hợp quy định tại khoản 2 Điều 2 Nghị định này, thời gian công tác khi nghỉ hưu ở tuổi cao hơn không quá 65 tuổi đối với nam và 60 tuổi đối với nữ.",
+      "parent": 32,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "II",
+          "title": "QUY ĐỊNH CỤ THỂ"
+        },
+        {
+          "type": "dieu",
+          "number": "4",
+          "title": "Thời gian công tác khi nghỉ hưu ở tuổi cao hơn"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 35,
+      "type": "chuong",
+      "number": "III",
+      "title": "ĐIỀU KHOẢN THI HÀNH",
+      "summary": "ĐIỀU KHOẢN THI HÀNH",
+      "content": "ĐIỀU KHOẢN THI HÀNH",
+      "parent": null,
+      "children": [
+        36,
+        39
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "III",
+          "title": "ĐIỀU KHOẢN THI HÀNH"
+        }
+      ]
+    },
+    {
+      "node_id": 36,
+      "type": "dieu",
+      "number": "5",
+      "title": "Hiệu lực thi hành",
+      "summary": "Hiệu lực thi hành",
+      "content": "Hiệu lực thi hành",
+      "parent": 35,
+      "children": [
+        37,
+        38
+      ],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "III",
+          "title": "ĐIỀU KHOẢN THI HÀNH"
+        },
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Hiệu lực thi hành"
+        }
+      ]
+    },
+    {
+      "node_id": 37,
+      "type": "khoan",
+      "number": "1",
+      "title": "Khoản 1",
+      "summary": "Nghị định này có hiệu lực thi hành từ ngày 20 tháng 10 năm 2022.",
+      "content": "Nghị định này có hiệu lực thi hành từ ngày 20 tháng 10 năm 2022.",
+      "parent": 36,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "III",
+          "title": "ĐIỀU KHOẢN THI HÀNH"
+        },
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Hiệu lực thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "1",
+          "title": "Khoản 1"
+        }
+      ]
+    },
+    {
+      "node_id": 38,
+      "type": "khoan",
+      "number": "2",
+      "title": "Khoản 2",
+      "summary": "Nghị định này thay thế Nghị định số 53/2015/NĐ-CP ngày 29 tháng 5 năm 2015 của Chính phủ quy định về nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức và Nghị định số 104/2020/NĐ-CP ngày 04 tháng 9 năm 2020 của Chính phủ sửa đổi, bổ sung Nghị định số 53/2015/NĐ-CP ngày 29 tháng 5 năm 2015 của Chính phủ quy định về nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức.",
+      "content": "Nghị định này thay thế Nghị định số 53/2015/NĐ-CP ngày 29 tháng 5 năm 2015 của Chính phủ quy định về nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức và Nghị định số 104/2020/NĐ-CP ngày 04 tháng 9 năm 2020 của Chính phủ sửa đổi, bổ sung Nghị định số 53/2015/NĐ-CP ngày 29 tháng 5 năm 2015 của Chính phủ quy định về nghỉ hưu ở tuổi cao hơn đối với cán bộ, công chức.",
+      "parent": 36,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "III",
+          "title": "ĐIỀU KHOẢN THI HÀNH"
+        },
+        {
+          "type": "dieu",
+          "number": "5",
+          "title": "Hiệu lực thi hành"
+        },
+        {
+          "type": "khoan",
+          "number": "2",
+          "title": "Khoản 2"
+        }
+      ]
+    },
+    {
+      "node_id": 39,
+      "type": "dieu",
+      "number": "6",
+      "title": "Trách nhiệm thi hành",
+      "summary": "Trách nhiệm thi hành\\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và người đứng đầu các cơ quan, tổ chức, đơn vị có liên quan chịu trách nhiệm thi hành Nghị định này.",
+      "content": "Trách nhiệm thi hành\\nCác Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và người đứng đầu các cơ quan, tổ chức, đơn vị có liên quan chịu trách nhiệm thi hành Nghị định này.",
+      "parent": 35,
+      "children": [],
+      "path": [
+        {
+          "type": "chuong",
+          "number": "III",
+          "title": "ĐIỀU KHOẢN THI HÀNH"
+        },
+        {
+          "type": "dieu",
+          "number": "6",
+          "title": "Trách nhiệm thi hành"
+        }
+      ]
+    }
+  ]
+}
